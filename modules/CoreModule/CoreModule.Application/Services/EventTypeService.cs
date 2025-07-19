@@ -8,12 +8,12 @@ using Shared.Core.Results;
 
 namespace CoreModule.Application.Services;
 
-public class EventTypeService : IEventTypeService
+public class EventTypeAppService : IEventTypeAppService
 {
     private readonly IMapper _mapper;
     private readonly IEventTypeRepository _eventTypeRepository;
 
-    public EventTypeService(IMapper mapper, IEventTypeRepository eventTypeRepository)
+    public EventTypeAppService(IMapper mapper, IEventTypeRepository eventTypeRepository)
     {
         _mapper = mapper;
         _eventTypeRepository = eventTypeRepository;

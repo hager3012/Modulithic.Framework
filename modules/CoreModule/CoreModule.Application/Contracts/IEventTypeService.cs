@@ -10,7 +10,7 @@ namespace CoreModule.Application.Contracts;
 /// <summary>
 /// Contract for event type entity.
 /// </summary>
-public interface IEventTypeService : ICrudAppService<CreateUpdateEventTypeDto, Result<EventTypeDto>, Guid, Result<List<EventTypeDto>>>, IApplicationService, IScopedService
+public interface IEventTypeAppService : ICrudAppService<CreateUpdateEventTypeDto, Result<EventTypeDto>, Guid, Result<List<EventTypeDto>>>, IApplicationService, IScopedService
 {
 
 }

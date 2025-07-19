@@ -13,7 +13,7 @@ public static class CoreModuleApplicationServiceCollections
 {
     public static IServiceCollection AddSampleModuleApplicationServices(this IServiceCollection services)
     {
-        services.AddScoped<IEventTypeService, EventTypeService>();
+        services.AddScoped<IEventTypeAppService, EventTypeAppService>();
 
         return services;
     }
