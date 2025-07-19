@@ -5,5 +5,8 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
-
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\shared\Shared.Domain\Shared.Domain.csproj" />
+    <ProjectReference Include="..\CoreModule.Core\CoreModule.Core.csproj" />
+  </ItemGroup>
 </Project>
