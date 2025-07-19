@@ -21,4 +21,5 @@
     <ProjectReference Include="..\..\shared\Shared.Ui\Shared.Ui.csproj" />
   </ItemGroup>
 		<Import Project="..\..\modules\SampleModule\PluginManifest.targets" />
+		<Import Project="..\..\modules\CoreModule\PluginManifest.targets" />
 </Project>

@@ -1,6 +1,21 @@
 {
   "Modules": [
     {
+      "Name": "CoreModule.Domain",
+      "Version": "1.0.0",
+      "CopyFolder": "modules/CoreModule/CoreModule.Domain/bin/Debug/net9.0/plugins"
+    },
+    {
+      "Name": "CoreModule.Core",
+      "Version": "1.0.0",
+      "CopyFolder": "modules/CoreModule/CoreModule.Core/bin/Debug/net9.0/plugins"
+    },
+    {
+      "Name": "CoreModule.Infrastructure",
+      "Version": "1.0.0",
+      "CopyFolder": "modules/CoreModule/CoreModule.Infrastructure/bin/Debug/net9.0/plugins"
+    },
+    {
       "Name": "SampleModule.Domain",
       "Version": "1.0.0",
       "CopyFolder": "modules/SampleModule/SampleModule.Domain/bin/Debug/net9.0/plugins"
