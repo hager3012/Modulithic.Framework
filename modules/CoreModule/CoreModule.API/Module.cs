@@ -11,6 +11,14 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using Shared.Core;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Reflection;
+using System.Threading.Tasks;
+using CoreModule.Infrastructure.Extensions;
+using CoreModule.Application.Extensions;
 
 namespace CoreModule.Application;
 
@@ -31,6 +39,7 @@ public class Module : IModule
     public void RegisterServices(IServiceCollection services, IConfiguration configuration)
     {
         services.AddControllers().AddApplicationPart(typeof(EventTypeController).Assembly);
-
+        services.AddInfrastructureCoreModuleServices(configuration);
+        // services.AddCoreModuleApplicationServices();
     }
 }

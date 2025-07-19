@@ -7,8 +7,8 @@ public class EventTypeAutoMapperProfileProvider : IHasAutoMapperProfiles
 {
     public IEnumerable<Profile> GetProfiles()
     {
-        return [
+        return new Profile[] {
             new EventTypeProfile()
-        ];
+    };
     }
 }

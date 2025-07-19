@@ -1,7 +1,7 @@
 namespace CoreModule.Application.DTOs.EventType;
 
 /// <summary>
-/// Sample Create Update Dto.
+/// EventTyp Create Update Dto.
 /// </summary>
 public class CreateUpdateEventTypeDto
 {

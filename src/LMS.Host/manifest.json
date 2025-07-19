@@ -1,6 +1,11 @@
 {
   "Modules": [
     {
+      "Name": "CoreModule.UI",
+      "Version": "1.0.0",
+      "CopyFolder": "modules/CoreModule/CoreModule.UI/bin/Debug/net9.0/plugins"
+    },
+    {
       "Name": "CoreModule.API",
       "Version": "1.0.0",
       "CopyFolder": "modules/CoreModule/CoreModule.API/bin/Debug/net9.0/plugins"
@@ -8,7 +13,7 @@
     {
       "Name": "CoreModule.Application",
       "Version": "1.0.0",
-      "CopyFolder": "modules/SampleModule/SampleModule.Application/bin/Debug/net9.0/plugins"
+      "CopyFolder": "modules/CorModule/CoreModule.Application/bin/Debug/net9.0/plugins"
     },
     {
       "Name": "CoreModule.Domain",

@@ -7,7 +7,7 @@ using System.Reflection;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace SampleModule.Infrastructure.Extensions;
+namespace CoreModule.Infrastructure.Extensions;
 /// <summary>
 /// Static class for defining services for infrastructure layer.
 /// </summary>

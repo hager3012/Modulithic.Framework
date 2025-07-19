@@ -10,6 +10,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using CoreModule.Domain.Repositories.EventTypes;
+using CoreModule.Infrastructure.Repositories.EventTypes;
 
 namespace CoreModule.Infrastructure.Extensions;
 

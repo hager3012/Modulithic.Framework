@@ -1,7 +1,7 @@
 namespace CoreModule.Application.DTOs.EventType;
 
 /// <summary>
-/// Sample View Dto.
+/// EventTyp View Dto.
 /// </summary>
 public class EventTypeDto
 {

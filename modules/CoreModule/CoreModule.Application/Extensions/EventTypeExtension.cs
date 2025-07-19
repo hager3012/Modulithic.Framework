@@ -11,7 +11,7 @@ namespace CoreModule.Application.Extensions;
 
 public static class CoreModuleApplicationServiceCollections
 {
-    public static IServiceCollection AddSampleModuleApplicationServices(this IServiceCollection services)
+    public static IServiceCollection AddCoreModuleApplicationServices(this IServiceCollection services)
     {
         services.AddScoped<IEventTypeAppService, EventTypeAppService>();
 

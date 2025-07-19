@@ -15,7 +15,7 @@ public class CoreModuleDbContextFactory : IDesignTimeDbContextFactory<CoreModule
     CoreModuleDBContext IDesignTimeDbContextFactory<CoreModuleDBContext>.CreateDbContext(string[] args)
     {
         var optionsBuilder = new DbContextOptionsBuilder<CoreModuleDBContext>();
-        optionsBuilder.UseNpgsql("Host=localhost;Port=5432;Database=LMSLocal;Username=postgres;Password=Admin1234;Include Error Detail=true");
+        optionsBuilder.UseNpgsql("Host=localhost;Port=5432;Database=LMSLocal;Username=postgres;Password=admin1234;Include Error Detail=true");
 
         return new CoreModuleDBContext(optionsBuilder.Options);
     }

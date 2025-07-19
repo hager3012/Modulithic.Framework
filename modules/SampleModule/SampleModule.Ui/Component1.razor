@@ -21,7 +21,7 @@ CreateCallback="CreateCustomer"
 
     </Columns>
 
-    <ActionsTemplate Context="employee">
+    @* <ActionsTemplate Context="employee">
         <MudMenu Icon="@Icons.Material.Filled.MoreVert" Color="Color.Primary" Size="Size.Small">
             <MudMenuItem OnClick="@(() => ViewEmoloyee(employee.Id))">
                 <MudIcon Icon="@Icons.Material.Filled.Visibility" /> View
@@ -33,7 +33,7 @@ CreateCallback="CreateCustomer"
                 <MudIcon Icon="@Icons.Material.Filled.Delete"/> Delete
             </MudMenuItem>
         </MudMenu>
-    </ActionsTemplate>
+    </ActionsTemplate> *@
 </DataGrid>
 
 @code{

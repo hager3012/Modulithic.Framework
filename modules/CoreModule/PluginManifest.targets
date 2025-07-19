@@ -4,7 +4,7 @@
 		<MSBuild Projects="..\..\modules\CoreModule\CoreModule.Domain\CoreModule.Domain.csproj" Targets="Publish" Properties="Configuration=$(Configuration);PublishDir=$(OutputPath)/plugins/CoreModule.Domain/" />
 		<MSBuild Projects="..\..\modules\CoreModule\CoreModule.Infrastructure\CoreModule.Infrastructure.csproj" Targets="Publish" Properties="Configuration=$(Configuration);PublishDir=$(OutputPath)/plugins/CoreModule.Infrastructure/" />
 		<MSBuild Projects="..\..\modules\CoreModule\CoreModule.Application\CoreModule.Application.csproj" Targets="Publish" Properties="Configuration=$(Configuration);PublishDir=$(OutputPath)/plugins/CoreModule.Application/" />
-		<!-- <MSBuild Projects="..\..\modules\CoreModule\CoreModule.Ui\CoreModule.Ui.csproj" Targets="Publish" Properties="Configuration=$(Configuration);PublishDir=$(OutputPath)/plugins/CoreModule.Ui/" /> -->
+		<MSBuild Projects="..\..\modules\CoreModule\CoreModule.Ui\CoreModule.Ui.csproj" Targets="Publish" Properties="Configuration=$(Configuration);PublishDir=$(OutputPath)/plugins/CoreModule.Ui/" />
 		<MSBuild Projects="..\..\modules\CoreModule\CoreModule.API\CoreModule.API.csproj" Targets="Publish" Properties="Configuration=$(Configuration);PublishDir=$(OutputPath)/plugins/CoreModule.API/" />
 		<MSBuild Projects="..\..\modules\CoreModule\CoreModule.Core\CoreModule.Core.csproj" Targets="Publish" Properties="Configuration=$(Configuration);PublishDir=$(OutputPath)/plugins/CoreModule.Core/" />
 	</Target>

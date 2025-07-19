@@ -18,7 +18,7 @@ public class EventTypeAppService : IEventTypeAppService
         _mapper = mapper;
         _eventTypeRepository = eventTypeRepository;
     }
-
+    #region Public Methods
     ///<inheritdoc />
     public async Task<Result<EventTypeDto>> CreateAsync(CreateUpdateEventTypeDto input)
     {
@@ -48,7 +48,7 @@ public class EventTypeAppService : IEventTypeAppService
         {
             return Result.Error("Event Type could not be deleted");
         }
-        
+
         return Result.Success(_mapper.Map<EventTypeDto>(eventType));
     }
 
@@ -74,21 +74,22 @@ public class EventTypeAppService : IEventTypeAppService
     ///<inheritdoc />
     public async Task<Result<EventTypeDto>> UpdateAsync(CreateUpdateEventTypeDto input, Guid id)
     {
-    var _eventType = await _eventTypeRepository.GetByIdAsync(id);
+        var _eventType = await _eventTypeRepository.GetByIdAsync(id);
 
         if (_eventType == null)
         {
             return Result.Error("Event Type not found");
-    }
-    _mapper.Map(input, _eventType);
+        }
+        _mapper.Map(input, _eventType);
 
-    var isUpdated = await _eventTypeRepository.EditAsync(_eventType);
+        var isUpdated = await _eventTypeRepository.EditAsync(_eventType);
 
-    if (!isUpdated)
-    {
-        return Result.Error("Event Type could not be updated");
+        if (!isUpdated)
+        {
+            return Result.Error("Event Type could not be updated");
+        }
+
+        return Result.Success(_mapper.Map<EventTypeDto>(_eventType));
     }
-    
-    return Result.Success(_mapper.Map<EventTypeDto>(_eventType));
-    }
+    #endregion
 }

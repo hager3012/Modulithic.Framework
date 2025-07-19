@@ -8,8 +8,7 @@ public class EventTypeProfile : Profile
 {
     public EventTypeProfile()
     {
-        CreateMap<CreateUpdateEventTypeDto, EventType>();
-
-        CreateMap<EventType, EventTypeDto>();
+        CreateMap<CreateUpdateEventTypeDto, EventType>().ReverseMap();
+        CreateMap<EventType, EventTypeDto>().ReverseMap();
     }
 } 
