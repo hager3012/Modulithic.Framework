@@ -1,6 +1,11 @@
 using Microsoft.EntityFrameworkCore;
 using CoreModule.Domain.Entities;
 using Shared.Infrastructure.Persistence;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
 
 namespace CoreModule.Infrastructure.Presistence.Context;
 
