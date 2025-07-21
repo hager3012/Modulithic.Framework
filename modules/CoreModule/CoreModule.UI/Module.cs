@@ -32,9 +32,9 @@ public class Module : IModule
     
     public void RegisterServices(IServiceCollection services, IConfiguration configuration)
     {
+        services.AddScoped<INavigationProvider, EventTypeNavigationProvider>();
         services.AddInfrastructureCoreModuleServices(configuration);
         services.AddCoreModuleApplicationServices();
-        services.AddScoped<INavigationProvider, EventTypeNavigationProvider>();
 
     }
 }

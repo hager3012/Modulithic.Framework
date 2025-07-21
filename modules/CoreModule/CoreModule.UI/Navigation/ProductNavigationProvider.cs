@@ -15,7 +15,7 @@ public class EventTypeNavigationProvider : INavigationProvider
             new NavMenuItem
             {
                 Title = "Core Module",
-                Url = "/Component/razor",
+                Url = "/EventType",
                 Icon = "oi oi-box"
             },
         };
